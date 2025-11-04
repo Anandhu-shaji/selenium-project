@@ -3,6 +3,8 @@ target/
 !**/src/main/**/target/
 !**/src/test/**/target/
 .kotlin
+# Ignore all reports
+reports/
 
 ### IntelliJ IDEA ###
 .idea/modules.xml
