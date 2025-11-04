@@ -20,19 +20,6 @@ public class ApiClient {
                     .extract().response();
         }
 
-        public static Response getRequest(String endpoint, Map<String, ?> pathParams) {
-            return RestAssured
-                    .given()
-                    .log().all()
-                    .pathParams(pathParams)
-                    .when()
-                    .get(endpoint)
-                    .then()
-                    .log().all()
-                    .extract()
-                    .response();
-        }
-
         public static Response postRequest(String endpoint, Object body) {
             return  RestAssured
                     .given()

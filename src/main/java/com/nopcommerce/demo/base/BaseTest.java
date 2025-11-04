@@ -1,9 +1,10 @@
 package com.nopcommerce.demo.base;
-
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 
+
 public class BaseTest {
+
     @BeforeMethod(alwaysRun = true)
     public void setup() {
         DriverFactory.initDriver();
@@ -13,4 +14,5 @@ public class BaseTest {
     public void tearDown() {
         DriverFactory.quitDriver();
     }
+
 }
