@@ -15,6 +15,10 @@ public class HomePage {
     public WebElement loginButton;
     @FindBy(xpath = "//a[text()='Log out']")
     public WebElement logOutButton;
+    @FindBy(xpath="//input[@id='small-searchterms']")
+    public WebElement searchInputField;
+    @FindBy(xpath="//button[@class='button-1 search-box-button' and text()='Search']")
+    public WebElement searchButton;
     public HomePage(WebDriver driver) {
         this.driver = driver;
         PageFactory.initElements(driver, this);
@@ -41,5 +45,13 @@ public class HomePage {
 
     public void clickLogOutButton() {
         logOutButton.click();
+    }
+
+    public void sendKeyToSearchField(String keyword) {
+        searchInputField.sendKeys(keyword);
+    }
+
+    public void clickSearchButton() {
+        searchButton.click();
     }
 }
