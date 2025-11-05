@@ -19,6 +19,8 @@ public class HomePage {
     public WebElement searchInputField;
     @FindBy(xpath="//button[@class='button-1 search-box-button' and text()='Search']")
     public WebElement searchButton;
+    @FindBy(xpath = "//a[@class='ico-register']")
+    public WebElement registerButton;
     public HomePage(WebDriver driver) {
         this.driver = driver;
         PageFactory.initElements(driver, this);
@@ -53,5 +55,10 @@ public class HomePage {
 
     public void clickSearchButton() {
         searchButton.click();
+    }
+
+    public void clickRegisterButton() {
+
+        registerButton.click();
     }
 }

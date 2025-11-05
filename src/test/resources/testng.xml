@@ -4,6 +4,8 @@
         <classes>
             <class name="com.nopcommerce.demo.tests.HomePageTests"/>
             <class name="com.nopcommerce.demo.tests.LoginTest"/>
+            <class name="com.nopcommerce.demo.tests.SearchTest"/>
+            <class name="com.nopcommerce.demo.tests.SignUpTest"/>
        </classes>
     </test>
 
