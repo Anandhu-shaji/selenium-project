@@ -2,7 +2,8 @@
 <suite name="Hybrid Suite" parallel="tests" thread-count="2">
     <test name="UI Tests">
         <classes>
-<!--            <class name="tests.LoginTest"/>-->
+            <class name="com.nopcommerce.demo.tests.HomePageTests"/>
+            <class name="com.nopcommerce.demo.tests.LoginTest"/>
        </classes>
     </test>
 

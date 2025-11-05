@@ -11,6 +11,10 @@ public class HomePage {
     public WebElement pageTitle;
     @FindBy(xpath = "//div[@class='newsletter-email']")
     public WebElement newsLetterField;
+    @FindBy(xpath = "//a[text() = 'Log in']")
+    public WebElement loginButton;
+    @FindBy(xpath = "//a[text()='Log out']")
+    public WebElement logOutButton;
     public HomePage(WebDriver driver) {
         this.driver = driver;
         PageFactory.initElements(driver, this);
@@ -21,8 +25,21 @@ public class HomePage {
         return pageTitle.getAttribute("alt");
 
     }
-    public Boolean getNewsLetterField(){
+    public Boolean isNewsLetterFieldDisplayed(){
         return newsLetterField.isDisplayed();
     }
+    public void loginButtonClick()  {
+        if (loginButton.isDisplayed()){
+            loginButton.click();
 
+        }
+    }
+    public Boolean isLogoutButtonDisplayed(){
+
+        return logOutButton.isDisplayed();
+    }
+
+    public void clickLogOutButton() {
+        logOutButton.click();
+    }
 }
