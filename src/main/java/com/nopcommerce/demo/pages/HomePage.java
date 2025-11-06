@@ -8,19 +8,19 @@ import org.openqa.selenium.support.PageFactory;
 public class HomePage {
     private WebDriver driver;
     @FindBy(xpath = "//img[@alt='nopCommerce demo store']")
-    public WebElement pageTitle;
+    private WebElement pageTitle;
     @FindBy(xpath = "//div[@class='newsletter-email']")
-    public WebElement newsLetterField;
+    private WebElement newsLetterField;
     @FindBy(xpath = "//a[text() = 'Log in']")
-    public WebElement loginButton;
+    private WebElement loginButton;
     @FindBy(xpath = "//a[text()='Log out']")
-    public WebElement logOutButton;
+    private WebElement logOutButton;
     @FindBy(xpath="//input[@id='small-searchterms']")
-    public WebElement searchInputField;
+    private WebElement searchInputField;
     @FindBy(xpath="//button[@class='button-1 search-box-button' and text()='Search']")
-    public WebElement searchButton;
+    private WebElement searchButton;
     @FindBy(xpath = "//a[@class='ico-register']")
-    public WebElement registerButton;
+    private WebElement registerButton;
     public HomePage(WebDriver driver) {
         this.driver = driver;
         PageFactory.initElements(driver, this);
