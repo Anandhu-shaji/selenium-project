@@ -1,5 +1,6 @@
 package com.nopcommerce.demo.pages;
 
+import org.apache.commons.math3.analysis.function.Exp;
 import org.openqa.selenium.*;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
@@ -56,7 +57,15 @@ public class SearchResultPage {
     }
 
     public void clickAddtoCartButton() {
-        addToCartButton.click();
+        try{
+            wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//article[@class='product-item']")));
+            addToCartButton.click();
+            wait.until(ExpectedConditions.presenceOfElementLocated(By.xpath("//div[contains(@class,'bar-notification')]//p[@class='content']")));
+
+        } catch (TimeoutException e) {
+            addToCartButton.click();
+        }
+
 
     }
     public String getProductName(){
@@ -85,10 +94,8 @@ public class SearchResultPage {
 
     public void clickTopShoppingCartBtn() {
         // Wait for the bar-notification to disappear
-                wait.until(ExpectedConditions.invisibilityOfElementLocated(
-                        By.xpath("//div[contains(@class,'bar-notification')]")
-                ));
-
-        shoppingCartBtn.click();
+                wait.until(ExpectedConditions.invisibilityOf(notificationMessage));
+                shoppingCartBtn.click();
     }
+
 }

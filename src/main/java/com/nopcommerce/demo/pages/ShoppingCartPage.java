@@ -13,6 +13,11 @@ public class ShoppingCartPage {
     private WebElement pageTitle;
     @FindBy(xpath="//button[@class='button-2 continue-shopping-button']")
     private WebElement continueShoppingBtn;
+    @FindBy(xpath = "//input[@id='termsofservice']")
+    private WebElement termsOfServiceCheckbox;
+    @FindBy(xpath = "//button[@id='checkout']")
+    private WebElement checkoutBtn;
+
     public ShoppingCartPage(WebDriver driver) {
         this.driver = driver;
         PageFactory.initElements(driver, this);
@@ -32,4 +37,10 @@ public class ShoppingCartPage {
     }
 
 
+    public void clickTermsOfService() {
+        termsOfServiceCheckbox.click();
+    }
+    public void clickCheckoutBtn() {
+        checkoutBtn.click();
+    }
 }
