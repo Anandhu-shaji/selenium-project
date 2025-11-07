@@ -1,7 +1,7 @@
 package com.nopcommerce.demo.pages;
 
-import org.apache.commons.math3.analysis.function.Exp;
 import org.openqa.selenium.*;
+import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 import org.openqa.selenium.support.ui.ExpectedConditions;
@@ -10,6 +10,8 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 import java.time.Duration;
 import java.util.ArrayList;
 import java.util.List;
+
+import static org.apache.poi.sl.draw.geom.GuideIf.Op.min;
 
 public class SearchResultPage {
     private WebDriver driver;
@@ -30,6 +32,16 @@ public class SearchResultPage {
 
     @FindBy(xpath = "//li[@id='topcartlink']")
     private  WebElement shoppingCartBtn;
+
+    @FindBy(xpath="//span[@class='ui-slider-handle ui-corner-all ui-state-default'][1]")
+    private WebElement minSlideBar;
+    @FindBy(xpath="//span[@class='ui-slider-handle ui-corner-all ui-state-default'][2]")
+    private WebElement maxSlideBar;
+
+    @FindBy(xpath="//div[@class='selected-price-range']/span[1]")
+    private WebElement selectedMinValue;
+    @FindBy(xpath="//div[@class='selected-price-range']/span[2]")
+    private WebElement selectedMaxValue;
 
     public SearchResultPage(WebDriver driver) {
         this.driver = driver;
@@ -97,5 +109,29 @@ public class SearchResultPage {
                 wait.until(ExpectedConditions.invisibilityOf(notificationMessage));
                 shoppingCartBtn.click();
     }
+    public void moveSlider( double targetedMinPrice,double targetedMaxPrice){
+        Actions actions=new Actions(driver);
+        double currentMinPrice = Double.parseDouble(selectedMinValue.getText());
+        double currentMaxPrice = Double.parseDouble(selectedMaxValue.getText());
+
+        while((currentMinPrice<=targetedMinPrice) && (currentMaxPrice<=targetedMaxPrice)){
+            actions.dragAndDropBy(minSlideBar,20,0).perform();
+            currentMinPrice = Double.parseDouble(selectedMinValue.getText());
+            actions.dragAndDropBy(maxSlideBar,0,30).perform();
+            currentMaxPrice = Double.parseDouble(selectedMaxValue.getText());
+        }
+
+
+
+
+
+    }
+    public String getSelectedMin(){
+        return selectedMinValue.getText();
+    }
+    public String getSelectedMax(){
+        return selectedMaxValue.getText();
+    }
+
 
 }
