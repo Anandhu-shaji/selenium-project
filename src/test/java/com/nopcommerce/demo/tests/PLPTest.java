@@ -53,6 +53,18 @@ public class PLPTest extends BaseTest {
         Assert.assertEquals(pageTitle,expectedTitle);
 
     }
+    @Test(dataProvider = "PLPData")
+    public void sortTest(String keyWord,String minPrice,String maxPrice,String expectedTitle) {
+        homePage.sendKeyToSearchField("book");
+        homePage.clickSearchButton();
+        //Click Sort button
+        searchResultPage.selectDropDown("Price: Low to High");
+        boolean isSorted = searchResultPage.sortedPLP();
+        Assert.assertTrue(isSorted,"PLP is not sorted low to high");
+
+
+    }
+
 
 
 

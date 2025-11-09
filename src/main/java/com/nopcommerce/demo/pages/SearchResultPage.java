@@ -6,6 +6,7 @@ import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.Select;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
 import java.time.Duration;
@@ -43,11 +44,15 @@ public class SearchResultPage {
     private WebElement bookCateogery;
     @FindBy(xpath="//div[@class='page-title']")
     private WebElement pageTitle;
+    @FindBy(id = "products-orderby")
+    private WebElement dropDown;
+    @FindBy(xpath="//span[@class='price actual-price']")
+    private List<WebElement> priceElements;
 
     public SearchResultPage(WebDriver driver) {
         this.driver = driver;
         PageFactory.initElements(driver, this);
-        wait= new WebDriverWait(driver, Duration.ofSeconds(15));
+        wait= new WebDriverWait(driver, Duration.ofSeconds(10));
 
     }
 
@@ -151,6 +156,43 @@ public class SearchResultPage {
         wait.until(ExpectedConditions.visibilityOf(pageTitle));
        return pageTitle.getText();
     }
+
+    public void selectDropDown(String options){
+                Select select = new Select(dropDown);
+                select.selectByVisibleText(options);
+                try{
+                    wait.until(ExpectedConditions.attributeContains(By.cssSelector(".ajax-products-busy"), "style", "display: block"));
+                }catch (TimeoutException e){
+                    select.selectByVisibleText(options);
+                }
+
+    }
+    public boolean sortedPLP(){
+        try{
+            wait.until(ExpectedConditions.attributeContains(By.cssSelector(".ajax-products-busy"), "style", "display: none"));
+        } catch (TimeoutException e) {
+            wait.until(ExpectedConditions.attributeContains(By.cssSelector(".ajax-products-busy"), "style", "display: none"));
+        }
+
+        List<Double> prices = new ArrayList<>();
+        boolean isSorted = true;
+        for(WebElement el:priceElements){
+            String priceText = el.getText().replace("$", "").replace(",", "").trim();
+            if(!priceText.isEmpty()) {
+                prices.add(Double.parseDouble(priceText));
+            }
+        }
+        for (int i = 0; i < prices.size()-1; i++) {
+            if(prices.get(i) > prices.get(i+1)){
+                isSorted = false;
+                break ;
+            }
+            
+        }
+       return isSorted;
+
+    }
+
 
 
 }
