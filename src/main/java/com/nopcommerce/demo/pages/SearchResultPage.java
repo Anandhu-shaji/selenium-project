@@ -1,5 +1,6 @@
 package com.nopcommerce.demo.pages;
 
+import org.apache.commons.math3.analysis.function.Exp;
 import org.openqa.selenium.*;
 import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.FindBy;
@@ -10,8 +11,6 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 import java.time.Duration;
 import java.util.ArrayList;
 import java.util.List;
-
-import static org.apache.poi.sl.draw.geom.GuideIf.Op.min;
 
 public class SearchResultPage {
     private WebDriver driver;
@@ -33,20 +32,22 @@ public class SearchResultPage {
     @FindBy(xpath = "//li[@id='topcartlink']")
     private  WebElement shoppingCartBtn;
 
-    @FindBy(xpath="//span[@class='ui-slider-handle ui-corner-all ui-state-default'][1]")
-    private WebElement minSlideBar;
-    @FindBy(xpath="//span[@class='ui-slider-handle ui-corner-all ui-state-default'][2]")
-    private WebElement maxSlideBar;
+    @FindBy(xpath = "//div[@id='price-range-slider']//span[contains(@class, 'ui-slider-handle')]")
+    private List<WebElement> handles;
 
-    @FindBy(xpath="//div[@class='selected-price-range']/span[1]")
-    private WebElement selectedMinValue;
-    @FindBy(xpath="//div[@class='selected-price-range']/span[2]")
-    private WebElement selectedMaxValue;
+    @FindBy(xpath="//span[@class='from']")
+    private WebElement min;
+    @FindBy(xpath="//span[@class='to']")
+    private WebElement max;
+    @FindBy(xpath="//li[@class='inactive']/a[text()=' Books ']")
+    private WebElement bookCateogery;
+    @FindBy(xpath="//div[@class='page-title']")
+    private WebElement pageTitle;
 
     public SearchResultPage(WebDriver driver) {
         this.driver = driver;
         PageFactory.initElements(driver, this);
-        wait= new WebDriverWait(driver, Duration.ofSeconds(10));
+        wait= new WebDriverWait(driver, Duration.ofSeconds(15));
 
     }
 
@@ -109,16 +110,27 @@ public class SearchResultPage {
                 wait.until(ExpectedConditions.invisibilityOf(notificationMessage));
                 shoppingCartBtn.click();
     }
-    public void moveSlider( double targetedMinPrice,double targetedMaxPrice){
+    public void moveSlider( double targetMin,double targetMax){
+        System.out.println("Inside move slider");
         Actions actions=new Actions(driver);
-        double currentMinPrice = Double.parseDouble(selectedMinValue.getText());
-        double currentMaxPrice = Double.parseDouble(selectedMaxValue.getText());
+        wait.until(ExpectedConditions.visibilityOf(min));
+        wait.until(ExpectedConditions.visibilityOf(max));
 
-        while((currentMinPrice<=targetedMinPrice) && (currentMaxPrice<=targetedMaxPrice)){
-            actions.dragAndDropBy(minSlideBar,20,0).perform();
-            currentMinPrice = Double.parseDouble(selectedMinValue.getText());
-            actions.dragAndDropBy(maxSlideBar,0,30).perform();
-            currentMaxPrice = Double.parseDouble(selectedMaxValue.getText());
+
+
+        while(true){
+                if(getSelectedMin() >= targetMin && getSelectedMax() <= targetMax  ){
+                   break;
+                }
+            if(getSelectedMin() < targetMin ){
+
+                wait.until(ExpectedConditions.visibilityOf(handles.getFirst()));
+                actions.clickAndHold(handles.getFirst()).moveByOffset(20,0).release().perform();
+            }
+            if(getSelectedMax() > targetMax){
+                wait.until(ExpectedConditions.visibilityOf(handles.get(1)));
+                actions.clickAndHold(handles.get(1)).moveByOffset(0,80).release().perform();
+            }
         }
 
 
@@ -126,11 +138,18 @@ public class SearchResultPage {
 
 
     }
-    public String getSelectedMin(){
-        return selectedMinValue.getText();
+    public double getSelectedMin(){
+        return Double.parseDouble(min.getText());
     }
-    public String getSelectedMax(){
-        return selectedMaxValue.getText();
+    public double getSelectedMax(){
+        return Double.parseDouble(max.getText());
+    }
+    public void clickCategory(){
+        bookCateogery.click();
+    }
+    public String getPageTitle(){
+        wait.until(ExpectedConditions.visibilityOf(pageTitle));
+       return pageTitle.getText();
     }
 
 

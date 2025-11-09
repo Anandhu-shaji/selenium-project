@@ -23,27 +23,34 @@ public class PLPTest extends BaseTest {
         searchResultPage = new SearchResultPage(driver);
 
     }
-//    @DataProvider(name = "searchData")
-//    public Object[][] getData() {
-//
-//        return ExcelUtils.readExcels("src/main/resources/testdata.xlsx","searchData");
-//    }
-//
-//    @Test(dataProvider = "searchData")
-    @Test
-    public void searchKeyword() throws InterruptedException {
-        homePage.sendKeyToSearchField("phone");
+    @DataProvider(name = "PLPData")
+    public Object[][] getData() {
+
+        return ExcelUtils.readExcels("src/main/resources/testdata.xlsx","PLPData");
+    }
+
+    @Test(dataProvider = "PLPData")
+    public void filterByPriceTest(String keyWord,String minPrice,String maxPrice,String productTitle) {
+        homePage.sendKeyToSearchField(keyWord);
         homePage.clickSearchButton();
         //Filter by price
-        Thread.sleep(300);
-        searchResultPage.moveSlider(700.0,1000.00);
-        Thread.sleep(300);
-        String min = searchResultPage.getSelectedMin();
-        String max = searchResultPage.getSelectedMax();
-        System.out.println(min + " : "+max);
-
-
-
+        double expectedMin=Double.parseDouble(minPrice);
+        double expectedMax=Double.parseDouble(maxPrice);
+        searchResultPage.moveSlider(expectedMin,expectedMax);
+        double actualMin = searchResultPage.getSelectedMin();
+        double actualMax = searchResultPage.getSelectedMax();
+        System.out.println(actualMin + " : "+actualMax);
+        boolean condition = ((actualMin>=expectedMin) && (actualMax<=expectedMax));
+        Assert.assertTrue(condition,"Condition failed (min and max prices are greater than actual)");
+    }
+    @Test(dataProvider = "PLPData")
+    public void categoriesTest(String keyWord,String minPrice,String maxPrice,String expectedTitle) {
+        homePage.sendKeyToSearchField(keyWord);
+        homePage.clickSearchButton();
+        //Click book Category
+        searchResultPage.clickCategory();
+        String pageTitle = searchResultPage.getPageTitle();
+        Assert.assertEquals(pageTitle,expectedTitle);
 
     }
 
