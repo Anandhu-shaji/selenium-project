@@ -1,0 +1,376 @@
+2025-11-12 01:10:04.749 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.utils.ConfigReader - Configuration loaded successfully from src/main/resources/config.properties
+2025-11-12 01:10:04.750 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.BaseTest - Initializing WebDriver
+2025-11-12 01:10:04.750 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: browser = chrome
+2025-11-12 01:10:04.750 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.DriverFactory - Initializing WebDriver for browser: chrome
+2025-11-12 01:10:04.923 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.utils.ExcelUtils - Read cell data [row 2, col 10]
+2025-11-12 01:10:04.924 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.utils.ConfigReader - Configuration loaded successfully from src/main/resources/config.properties
+2025-11-12 01:10:04.924 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.BaseTest - Initializing WebDriver
+2025-11-12 01:10:04.924 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: browser = chrome
+2025-11-12 01:10:04.924 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.DriverFactory - Initializing WebDriver for browser: chrome
+2025-11-12 01:10:05.543 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.base.DriverFactory - ChromeDriver initialized successfully
+2025-11-12 01:10:05.543 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.base.DriverFactory - ChromeDriver initialized successfully
+2025-11-12 01:10:05.913 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.DriverFactory - Browser window maximized
+2025-11-12 01:10:05.913 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver initialized successfully
+2025-11-12 01:10:05.915 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: url = https://demo.nopcommerce.com/
+2025-11-12 01:10:05.919 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.DriverFactory - Browser window maximized
+2025-11-12 01:10:05.919 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver initialized successfully
+2025-11-12 01:10:05.920 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: url = https://demo.nopcommerce.com/
+2025-11-12 01:10:06.685 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.reporting.ExtentManager - ExtentReports initialized at reports/extent-report.html
+2025-11-12 01:10:06.685 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.reporting.ExtentManager - Create ExtentReports instance
+2025-11-12 01:10:06.687 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.reporting.ExtentTestManager - Test started: testCheckoutAsGuest
+2025-11-12 01:10:06.687 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.reporting.ExtentTestManager - Test started: checkNewsletterFieldVisible
+2025-11-12 01:10:06.688 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.tests.HomePageTests - Starting News letter field validation
+2025-11-12 01:10:06.689 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.CheckoutTest - Start guest checkout test 
+2025-11-12 01:10:06.690 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.CheckoutTest - Send iPhone to the search bar
+2025-11-12 01:10:06.874 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.pages.HomePage - Newsletter field displayed: true
+2025-11-12 01:10:06.882 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.tests.HomePageTests - Got the news letter field
+2025-11-12 01:10:06.883 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.tests.HomePageTests - Test passed
+2025-11-12 01:10:06.952 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.HomePage - Entered 'iPhone' in search field
+2025-11-12 01:10:06.952 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.CheckoutTest - Clicking 'Product Search icon'
+2025-11-12 01:10:06.979 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.DriverFactory - WebDriver session ended
+2025-11-12 01:10:06.979 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver closed successfully
+2025-11-12 01:10:06.980 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.utils.ConfigReader - Configuration loaded successfully from src/main/resources/config.properties
+2025-11-12 01:10:06.980 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.BaseTest - Initializing WebDriver
+2025-11-12 01:10:06.980 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: browser = chrome
+2025-11-12 01:10:06.980 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.DriverFactory - Initializing WebDriver for browser: chrome
+2025-11-12 01:10:07.416 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.base.DriverFactory - ChromeDriver initialized successfully
+2025-11-12 01:10:07.499 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.HomePage - Search button clicked
+2025-11-12 01:10:07.499 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.CheckoutTest - Clicking 'Add to Cart'
+2025-11-12 01:10:07.499 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SearchResultPage - Clicking add to cart button
+2025-11-12 01:10:07.789 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.DriverFactory - Browser window maximized
+2025-11-12 01:10:07.789 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver initialized successfully
+2025-11-12 01:10:07.790 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: url = https://demo.nopcommerce.com/
+2025-11-12 01:10:08.586 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.reporting.ExtentTestManager - Test started: testHomePageTitle
+2025-11-12 01:10:08.589 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.tests.HomePageTests - Starting Home page title test
+2025-11-12 01:10:08.601 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.pages.HomePage - Page title retrieved: nopCommerce demo store
+2025-11-12 01:10:08.609 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.tests.HomePageTests - Got home page title : nopCommerce demo store
+2025-11-12 01:10:08.609 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.tests.HomePageTests - Test passed
+2025-11-12 01:10:08.701 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.DriverFactory - WebDriver session ended
+2025-11-12 01:10:08.701 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver closed successfully
+2025-11-12 01:10:08.717 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.utils.ExcelUtils - Read cell data [row 3, col 3]
+2025-11-12 01:10:08.717 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.utils.ConfigReader - Configuration loaded successfully from src/main/resources/config.properties
+2025-11-12 01:10:08.717 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.BaseTest - Initializing WebDriver
+2025-11-12 01:10:08.717 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: browser = chrome
+2025-11-12 01:10:08.717 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.DriverFactory - Initializing WebDriver for browser: chrome
+2025-11-12 01:10:09.199 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.base.DriverFactory - ChromeDriver initialized successfully
+2025-11-12 01:10:09.572 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.DriverFactory - Browser window maximized
+2025-11-12 01:10:09.572 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver initialized successfully
+2025-11-12 01:10:09.573 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: url = https://demo.nopcommerce.com/
+2025-11-12 01:10:10.297 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.reporting.ExtentTestManager - Test started: testLogin
+2025-11-12 01:10:10.300 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.tests.LoginTest - Starting login test.........
+2025-11-12 01:10:10.914 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.pages.HomePage - Login button clicked
+2025-11-12 01:10:10.915 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.pages.LoginPage - Entering email address : test123@gmail.com 
+2025-11-12 01:10:10.975 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.pages.LoginPage - Entering password :  
+2025-11-12 01:10:11.038 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.pages.LoginPage - Clicking login button
+2025-11-12 01:10:11.403 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.tests.LoginTest - Invalid user...........
+2025-11-12 01:10:11.404 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.pages.LoginPage - Fetching login error message
+2025-11-12 01:10:11.447 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.tests.LoginTest - Invalid user login test passed
+2025-11-12 01:10:11.541 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.DriverFactory - WebDriver session ended
+2025-11-12 01:10:11.541 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver closed successfully
+2025-11-12 01:10:11.542 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.utils.ConfigReader - Configuration loaded successfully from src/main/resources/config.properties
+2025-11-12 01:10:11.542 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.BaseTest - Initializing WebDriver
+2025-11-12 01:10:11.542 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: browser = chrome
+2025-11-12 01:10:11.542 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.DriverFactory - Initializing WebDriver for browser: chrome
+2025-11-12 01:10:11.999 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.base.DriverFactory - ChromeDriver initialized successfully
+2025-11-12 01:10:12.373 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.DriverFactory - Browser window maximized
+2025-11-12 01:10:12.374 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver initialized successfully
+2025-11-12 01:10:12.375 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: url = https://demo.nopcommerce.com/
+2025-11-12 01:10:12.837 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.reporting.ExtentTestManager - Test started: testLogin
+2025-11-12 01:10:12.837 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.tests.LoginTest - Starting login test.........
+2025-11-12 01:10:13.741 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.pages.HomePage - Login button clicked
+2025-11-12 01:10:13.741 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.pages.LoginPage - Entering email address : testuser12@gmail.com 
+2025-11-12 01:10:13.807 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.pages.LoginPage - Entering password :  
+2025-11-12 01:10:13.831 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.pages.LoginPage - Clicking login button
+2025-11-12 01:10:14.220 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.tests.LoginTest - Invalid user...........
+2025-11-12 01:10:14.220 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.pages.LoginPage - Fetching login error message
+2025-11-12 01:10:14.259 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.tests.LoginTest - Invalid user login test passed
+2025-11-12 01:10:14.354 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.DriverFactory - WebDriver session ended
+2025-11-12 01:10:14.354 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver closed successfully
+2025-11-12 01:10:14.370 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.utils.ExcelUtils - Read cell data [row 2, col 5]
+2025-11-12 01:10:14.371 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.utils.ConfigReader - Configuration loaded successfully from src/main/resources/config.properties
+2025-11-12 01:10:14.371 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.BaseTest - Initializing WebDriver
+2025-11-12 01:10:14.371 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: browser = chrome
+2025-11-12 01:10:14.371 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.DriverFactory - Initializing WebDriver for browser: chrome
+2025-11-12 01:10:14.871 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.base.DriverFactory - ChromeDriver initialized successfully
+2025-11-12 01:10:15.245 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.DriverFactory - Browser window maximized
+2025-11-12 01:10:15.246 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver initialized successfully
+2025-11-12 01:10:15.247 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: url = https://demo.nopcommerce.com/
+2025-11-12 01:10:15.979 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.reporting.ExtentTestManager - Test started: categoriesTest
+2025-11-12 01:10:15.983 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.tests.PLPTest - Start PLP filter by book cateogery
+2025-11-12 01:10:15.986 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.tests.PLPTest - Send book to product search bar
+2025-11-12 01:10:16.054 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.pages.HomePage - Entered 'book' in search field
+2025-11-12 01:10:16.054 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.tests.PLPTest - Clicking search button
+2025-11-12 01:10:16.767 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.pages.HomePage - Search button clicked
+2025-11-12 01:10:16.768 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.tests.PLPTest - Navigated to PLP
+2025-11-12 01:10:16.768 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.tests.PLPTest - Clicking Category
+2025-11-12 01:10:17.395 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.tests.PLPTest - Checking the page tile is Books
+2025-11-12 01:10:17.396 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.tests.PLPTest - Category filter test passed
+2025-11-12 01:10:17.486 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.DriverFactory - WebDriver session ended
+2025-11-12 01:10:17.489 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver closed successfully
+2025-11-12 01:10:17.500 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.utils.ExcelUtils - Read cell data [row 2, col 5]
+2025-11-12 01:10:17.501 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.utils.ConfigReader - Configuration loaded successfully from src/main/resources/config.properties
+2025-11-12 01:10:17.501 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.BaseTest - Initializing WebDriver
+2025-11-12 01:10:17.501 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: browser = chrome
+2025-11-12 01:10:17.501 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.DriverFactory - Initializing WebDriver for browser: chrome
+2025-11-12 01:10:17.943 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.base.DriverFactory - ChromeDriver initialized successfully
+2025-11-12 01:10:18.311 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.DriverFactory - Browser window maximized
+2025-11-12 01:10:18.311 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver initialized successfully
+2025-11-12 01:10:18.312 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: url = https://demo.nopcommerce.com/
+2025-11-12 01:10:19.025 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.reporting.ExtentTestManager - Test started: filterByPriceTest
+2025-11-12 01:10:19.026 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.tests.PLPTest - Start PLP filter by price test
+2025-11-12 01:10:19.026 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.tests.PLPTest - Send book to product search bar
+2025-11-12 01:10:19.082 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.pages.HomePage - Entered 'book' in search field
+2025-11-12 01:10:19.082 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.tests.PLPTest - Clicking search button
+2025-11-12 01:10:19.113 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.pages.HomePage - Search button clicked
+2025-11-12 01:10:19.113 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.tests.PLPTest - Navigated to PLP
+2025-11-12 01:10:19.113 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.tests.PLPTest - Selecting 1000.0 and 1500.0 from the slider
+2025-11-12 01:10:28.179 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.CheckoutTest - Product added to cart
+2025-11-12 01:10:28.180 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.CheckoutTest - Clicking 'Shopping cart'
+2025-11-12 01:10:43.421 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.CheckoutTest - Clicking the terms of service
+2025-11-12 01:10:43.421 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.ShoppingCartPage - Clicking terms of service
+2025-11-12 01:10:43.469 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.CheckoutTest - Clicking checkout button
+2025-11-12 01:10:43.469 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.ShoppingCartPage - Clicking checkout button
+2025-11-12 01:10:43.497 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.CheckoutTest - Checkout button clicked 
+2025-11-12 01:10:43.497 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.CheckoutTest - Clicking checkout as Guest button
+2025-11-12 01:10:43.497 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.LoginPage - Clicking Checkout as Guest button
+2025-11-12 01:10:44.917 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.CheckoutTest - Filling guest user information
+2025-11-12 01:10:44.917 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.CheckoutPage - Entering firstName : Test
+2025-11-12 01:10:45.053 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.CheckoutPage - Entering Last Name : User
+2025-11-12 01:10:45.077 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.CheckoutPage - Entering email : testuser12@gmail.com
+2025-11-12 01:10:45.100 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.CheckoutPage - Choosing country : Brazil
+2025-11-12 01:10:45.162 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.CheckoutPage - Choosing state : Pernambuco
+2025-11-12 01:10:45.499 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.CheckoutPage - Entering city Stansanvia 
+2025-11-12 01:10:45.522 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.CheckoutPage - Entering first address Rua das Palmeiras, 245
+Bairro Jardim Paulista
+São Paulo – SP, 01414-000
+2025-11-12 01:10:45.557 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.CheckoutPage - Entering second address Rua das Palmeiras, 245
+Bairro Jardim Paulista
+São Paulo – SP, 01414-000 
+2025-11-12 01:10:45.590 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.CheckoutPage - Entering zip code 04567-123
+ 
+2025-11-12 01:10:45.612 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.CheckoutPage - Entering phone number 91234-5678 
+2025-11-12 01:10:45.633 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.CheckoutTest - Clicking continue button from Shipping address page
+2025-11-12 01:10:45.667 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.CheckoutPage - Billing : continue button clicked
+2025-11-12 01:10:45.667 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.CheckoutTest - Selectng Shipping method
+2025-11-12 01:10:45.667 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.CheckoutPage - Choosing Shipping method : 
+2025-11-12 01:10:46.145 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.CheckoutTest - Clicking continue button from Shipping method page
+2025-11-12 01:10:46.178 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.CheckoutPage - Shipping method : continue button clicked
+2025-11-12 01:10:46.178 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.CheckoutTest - Clicking continue button from Payment method page
+2025-11-12 01:10:46.720 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.CheckoutPage - Payment method : continue button clicked
+2025-11-12 01:10:46.720 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.CheckoutTest - Clicking continue button from Payment Info page
+2025-11-12 01:10:47.275 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.CheckoutPage - Payment info : continue button clicked
+2025-11-12 01:10:47.275 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.CheckoutTest - Placing Order....
+2025-11-12 01:10:47.826 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.CheckoutPage - Confirm button clicked
+2025-11-12 01:10:47.826 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.CheckoutTest - Verify Order confirmation message
+2025-11-12 01:10:48.562 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.CheckoutPage - Success message displayed : true
+2025-11-12 01:10:48.570 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.CheckoutTest - Guest checkout test passed successfully
+2025-11-12 01:10:48.674 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.DriverFactory - WebDriver session ended
+2025-11-12 01:10:48.674 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver closed successfully
+2025-11-12 01:10:48.685 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.utils.ExcelUtils - Read cell data [row 2, col 5]
+2025-11-12 01:10:48.685 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.utils.ConfigReader - Configuration loaded successfully from src/main/resources/config.properties
+2025-11-12 01:10:48.685 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.BaseTest - Initializing WebDriver
+2025-11-12 01:10:48.685 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: browser = chrome
+2025-11-12 01:10:48.685 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.DriverFactory - Initializing WebDriver for browser: chrome
+2025-11-12 01:10:49.228 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.base.DriverFactory - ChromeDriver initialized successfully
+2025-11-12 01:10:49.597 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.DriverFactory - Browser window maximized
+2025-11-12 01:10:49.597 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver initialized successfully
+2025-11-12 01:10:49.598 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: url = https://demo.nopcommerce.com/
+2025-11-12 01:10:50.205 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.reporting.ExtentTestManager - Test started: sortTest
+2025-11-12 01:10:50.206 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.PLPTest - Start PLP sort by Price: Low to High 
+2025-11-12 01:10:50.273 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.HomePage - Entered 'book' in search field
+2025-11-12 01:10:50.273 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.PLPTest - Clicking search button
+2025-11-12 01:10:50.980 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.HomePage - Search button clicked
+2025-11-12 01:10:50.980 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.PLPTest - Navigated to PLP
+2025-11-12 01:10:50.980 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.PLPTest - Selecting Price: Low to High from sort by
+2025-11-12 01:10:51.076 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.PLPTest - Checking the PLP is sorted by Price: Low to High
+2025-11-12 01:10:51.594 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SearchResultPage - AJAX loader disappeared.
+2025-11-12 01:10:51.622 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.PLPTest - PLP is sorted according to Low to High
+2025-11-12 01:10:51.715 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.DriverFactory - WebDriver session ended
+2025-11-12 01:10:51.715 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver closed successfully
+2025-11-12 01:10:51.724 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.utils.ExcelUtils - Read cell data [row 3, col 2]
+2025-11-12 01:10:51.725 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.utils.ConfigReader - Configuration loaded successfully from src/main/resources/config.properties
+2025-11-12 01:10:51.725 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.BaseTest - Initializing WebDriver
+2025-11-12 01:10:51.725 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: browser = chrome
+2025-11-12 01:10:51.725 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.DriverFactory - Initializing WebDriver for browser: chrome
+2025-11-12 01:10:52.222 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.base.DriverFactory - ChromeDriver initialized successfully
+2025-11-12 01:10:52.598 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.DriverFactory - Browser window maximized
+2025-11-12 01:10:52.598 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver initialized successfully
+2025-11-12 01:10:52.598 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: url = https://demo.nopcommerce.com/
+2025-11-12 01:10:53.269 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.reporting.ExtentTestManager - Test started: searchKeyword
+2025-11-12 01:10:53.270 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.SearchTest - Start searching keyword test
+2025-11-12 01:10:53.270 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.SearchTest - Navigating to Home Page and search
+2025-11-12 01:10:53.271 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.SearchTest - Entering search keyword : shoes 
+2025-11-12 01:10:53.326 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.HomePage - Entered 'shoes' in search field
+2025-11-12 01:10:53.326 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SearchTest - Clicking search button
+2025-11-12 01:10:54.094 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.HomePage - Search button clicked
+2025-11-12 01:10:54.095 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SearchTest - Fetching the searched keyword
+2025-11-12 01:10:54.095 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SearchResultPage - Fetching searched keyword text
+2025-11-12 01:10:54.103 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.SearchTest - Test passed : expected keyword and searched keyword are matching
+2025-11-12 01:10:54.103 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.SearchTest - Checking valid PLP
+2025-11-12 01:10:54.103 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SearchResultPage - Fetching all product names
+2025-11-12 01:10:54.127 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.SearchTest - Test passed:List of product contains name : shoes 
+2025-11-12 01:10:54.222 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.DriverFactory - WebDriver session ended
+2025-11-12 01:10:54.222 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver closed successfully
+2025-11-12 01:10:54.223 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.utils.ConfigReader - Configuration loaded successfully from src/main/resources/config.properties
+2025-11-12 01:10:54.223 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.BaseTest - Initializing WebDriver
+2025-11-12 01:10:54.223 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: browser = chrome
+2025-11-12 01:10:54.223 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.DriverFactory - Initializing WebDriver for browser: chrome
+2025-11-12 01:10:54.745 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.base.DriverFactory - ChromeDriver initialized successfully
+2025-11-12 01:10:54.763 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.DriverFactory - Browser window maximized
+2025-11-12 01:10:54.763 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver initialized successfully
+2025-11-12 01:10:54.764 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: url = https://demo.nopcommerce.com/
+2025-11-12 01:10:55.544 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.reporting.ExtentTestManager - Test started: searchKeyword
+2025-11-12 01:10:55.544 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.SearchTest - Start searching keyword test
+2025-11-12 01:10:55.544 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.SearchTest - Navigating to Home Page and search
+2025-11-12 01:10:55.548 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.SearchTest - Entering search keyword : blah blah 
+2025-11-12 01:10:55.635 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.HomePage - Entered 'blah blah' in search field
+2025-11-12 01:10:55.635 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SearchTest - Clicking search button
+2025-11-12 01:10:56.140 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.HomePage - Search button clicked
+2025-11-12 01:10:56.140 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SearchTest - Fetching the searched keyword
+2025-11-12 01:10:56.140 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SearchResultPage - Fetching searched keyword text
+2025-11-12 01:10:56.148 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.SearchTest - Test passed : expected keyword and searched keyword are matching
+2025-11-12 01:10:56.148 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SearchTest - Fetching validation message for invalid search key
+2025-11-12 01:10:56.148 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SearchResultPage - Fetching validation message
+2025-11-12 01:10:56.158 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.SearchTest - Validation message is showing for invalid search
+2025-11-12 01:10:56.252 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.DriverFactory - WebDriver session ended
+2025-11-12 01:10:56.252 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver closed successfully
+2025-11-12 01:10:56.261 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.utils.ExcelUtils - Read cell data [row 2, col 1]
+2025-11-12 01:10:56.261 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.utils.ConfigReader - Configuration loaded successfully from src/main/resources/config.properties
+2025-11-12 01:10:56.261 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.BaseTest - Initializing WebDriver
+2025-11-12 01:10:56.261 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: browser = chrome
+2025-11-12 01:10:56.261 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.DriverFactory - Initializing WebDriver for browser: chrome
+2025-11-12 01:10:56.705 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.base.DriverFactory - ChromeDriver initialized successfully
+2025-11-12 01:10:57.076 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.DriverFactory - Browser window maximized
+2025-11-12 01:10:57.076 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver initialized successfully
+2025-11-12 01:10:57.077 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: url = https://demo.nopcommerce.com/
+2025-11-12 01:10:57.853 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.reporting.ExtentTestManager - Test started: testShoppingCart
+2025-11-12 01:10:57.853 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.ShoppingCartTest - Start Shopping Cart testing
+2025-11-12 01:10:57.853 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.ShoppingCartTest - Navigating to Home Page
+2025-11-12 01:10:58.008 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.HomePage - Entered 'iPhone' in search field
+2025-11-12 01:10:58.554 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.HomePage - Search button clicked
+2025-11-12 01:10:58.554 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.ShoppingCartTest - 
+2025-11-12 01:10:58.554 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SearchResultPage - Fetching product name
+2025-11-12 01:10:58.565 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.ShoppingCartTest - Clicking 'Add to Cart'
+2025-11-12 01:10:58.565 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SearchResultPage - Clicking add to cart button
+2025-11-12 01:11:19.224 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SearchResultPage - Fetching notification popup message
+2025-11-12 01:11:19.635 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.ShoppingCartTest - Product added to cart successfully
+2025-11-12 01:11:19.635 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.ShoppingCartTest - Navigating to Shopping Cart page
+2025-11-12 01:11:34.322 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.ShoppingCartPage - Fetching product title
+2025-11-12 01:11:34.330 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.ShoppingCartTest - Navigated to Shopping Cart page
+2025-11-12 01:11:34.330 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.ShoppingCartPage - Fetching product name
+2025-11-12 01:11:34.337 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.ShoppingCartTest - Product present in cart: Apple iPhone 16 128GB
+2025-11-12 01:11:34.437 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.DriverFactory - WebDriver session ended
+2025-11-12 01:11:34.437 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver closed successfully
+2025-11-12 01:11:34.445 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.utils.ExcelUtils - Read cell data [row 3, col 5]
+2025-11-12 01:11:34.446 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.utils.ConfigReader - Configuration loaded successfully from src/main/resources/config.properties
+2025-11-12 01:11:34.446 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.BaseTest - Initializing WebDriver
+2025-11-12 01:11:34.446 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: browser = chrome
+2025-11-12 01:11:34.446 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.DriverFactory - Initializing WebDriver for browser: chrome
+2025-11-12 01:11:34.939 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.base.DriverFactory - ChromeDriver initialized successfully
+2025-11-12 01:11:35.321 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.DriverFactory - Browser window maximized
+2025-11-12 01:11:35.322 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver initialized successfully
+2025-11-12 01:11:35.322 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: url = https://demo.nopcommerce.com/
+2025-11-12 01:11:35.939 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.reporting.ExtentTestManager - Test started: testUserSignUp
+2025-11-12 01:11:35.940 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.SignUpTest - Starting User Signup Test
+2025-11-12 01:11:35.940 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SignUpTest - Clicking Register button
+2025-11-12 01:11:36.440 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.HomePage - Register button clicked
+2025-11-12 01:11:36.441 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SignUpTest - Choosing gender : Male
+2025-11-12 01:11:36.441 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SignUpPage - Clicking Male gender option  
+2025-11-12 01:11:36.472 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SignUpTest - Entering first name : Anirudh
+2025-11-12 01:11:36.472 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SignUpPage - Entering firstName : Anirudh
+2025-11-12 01:11:36.565 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SignUpTest - Entering last name : Ravichandran
+2025-11-12 01:11:36.565 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SignUpPage - Entering Last Name : Ravichandran
+2025-11-12 01:11:36.589 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SignUpTest - Entering email  : annir12@yopmail.com
+2025-11-12 01:11:36.589 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SignUpPage - Entering email : annir12@yopmail.com
+2025-11-12 01:11:36.612 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SignUpTest - Entering password :
+2025-11-12 01:11:36.612 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SignUpPage - Entering password : 
+2025-11-12 01:11:36.637 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SignUpTest - Confirming password :
+2025-11-12 01:11:36.637 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SignUpPage - Confirming password : 
+2025-11-12 01:11:36.657 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SignUpTest - Clicking Register button
+2025-11-12 01:11:36.657 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SignUpPage - Clicking Register button
+2025-11-12 01:11:36.684 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SignUpTest - Fetching success message
+2025-11-12 01:11:36.684 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SignUpPage - Fetching Success message after registering
+2025-11-12 01:11:46.729 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.RetryAnalyzer - 🔁 Retrying test 'testUserSignUp' (attempt 2)
+2025-11-12 01:11:46.829 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.DriverFactory - WebDriver session ended
+2025-11-12 01:11:46.829 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver closed successfully
+2025-11-12 01:11:46.830 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.utils.ConfigReader - Configuration loaded successfully from src/main/resources/config.properties
+2025-11-12 01:11:46.830 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.BaseTest - Initializing WebDriver
+2025-11-12 01:11:46.830 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: browser = chrome
+2025-11-12 01:11:46.830 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.DriverFactory - Initializing WebDriver for browser: chrome
+2025-11-12 01:11:47.294 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.base.DriverFactory - ChromeDriver initialized successfully
+2025-11-12 01:11:47.662 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.DriverFactory - Browser window maximized
+2025-11-12 01:11:47.662 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver initialized successfully
+2025-11-12 01:11:47.663 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: url = https://demo.nopcommerce.com/
+2025-11-12 01:11:48.362 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.reporting.ExtentTestManager - Test started: testUserSignUp
+2025-11-12 01:11:48.362 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.SignUpTest - Starting User Signup Test
+2025-11-12 01:11:48.366 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SignUpTest - Clicking Register button
+2025-11-12 01:11:48.854 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.HomePage - Register button clicked
+2025-11-12 01:11:48.855 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SignUpTest - Choosing gender : Male
+2025-11-12 01:11:48.855 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SignUpPage - Clicking Male gender option  
+2025-11-12 01:11:48.887 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SignUpTest - Entering first name : Anirudh
+2025-11-12 01:11:48.887 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SignUpPage - Entering firstName : Anirudh
+2025-11-12 01:11:48.991 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SignUpTest - Entering last name : Ravichandran
+2025-11-12 01:11:48.991 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SignUpPage - Entering Last Name : Ravichandran
+2025-11-12 01:11:49.014 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SignUpTest - Entering email  : annir12@yopmail.com
+2025-11-12 01:11:49.014 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SignUpPage - Entering email : annir12@yopmail.com
+2025-11-12 01:11:49.036 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SignUpTest - Entering password :
+2025-11-12 01:11:49.036 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SignUpPage - Entering password : 
+2025-11-12 01:11:49.171 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SignUpTest - Confirming password :
+2025-11-12 01:11:49.171 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SignUpPage - Confirming password : 
+2025-11-12 01:11:49.191 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SignUpTest - Clicking Register button
+2025-11-12 01:11:49.191 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SignUpPage - Clicking Register button
+2025-11-12 01:11:49.218 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SignUpTest - Fetching success message
+2025-11-12 01:11:49.218 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SignUpPage - Fetching Success message after registering
+2025-11-12 01:11:49.995 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.SignUpTest - Test passed : Account created successfully
+2025-11-12 01:11:50.087 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.DriverFactory - WebDriver session ended
+2025-11-12 01:11:50.087 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver closed successfully
+2025-11-12 01:11:50.087 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.utils.ConfigReader - Configuration loaded successfully from src/main/resources/config.properties
+2025-11-12 01:11:50.087 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.BaseTest - Initializing WebDriver
+2025-11-12 01:11:50.087 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: browser = chrome
+2025-11-12 01:11:50.087 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.DriverFactory - Initializing WebDriver for browser: chrome
+2025-11-12 01:11:50.564 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.base.DriverFactory - ChromeDriver initialized successfully
+2025-11-12 01:11:50.934 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.DriverFactory - Browser window maximized
+2025-11-12 01:11:50.934 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver initialized successfully
+2025-11-12 01:11:50.935 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: url = https://demo.nopcommerce.com/
+2025-11-12 01:11:51.633 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.reporting.ExtentTestManager - Test started: testUserSignUp
+2025-11-12 01:11:51.633 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.SignUpTest - Starting User Signup Test
+2025-11-12 01:11:51.633 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SignUpTest - Clicking Register button
+2025-11-12 01:11:52.143 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.HomePage - Register button clicked
+2025-11-12 01:11:52.143 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SignUpTest - Choosing gender : Female
+2025-11-12 01:11:52.143 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SignUpPage - Clicking Female gender option  
+2025-11-12 01:11:52.173 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SignUpTest - Entering first name : Latha
+2025-11-12 01:11:52.173 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SignUpPage - Entering firstName : Latha
+2025-11-12 01:11:52.251 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SignUpTest - Entering last name : Kumari
+2025-11-12 01:11:52.251 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SignUpPage - Entering Last Name : Kumari
+2025-11-12 01:11:52.273 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SignUpTest - Entering email  : latha2w3@yahoo.com
+2025-11-12 01:11:52.273 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SignUpPage - Entering email : latha2w3@yahoo.com
+2025-11-12 01:11:52.296 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SignUpTest - Entering password :
+2025-11-12 01:11:52.296 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SignUpPage - Entering password : 
+2025-11-12 01:11:52.319 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SignUpTest - Confirming password :
+2025-11-12 01:11:52.319 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SignUpPage - Confirming password : 
+2025-11-12 01:11:52.340 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SignUpTest - Clicking Register button
+2025-11-12 01:11:52.340 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SignUpPage - Clicking Register button
+2025-11-12 01:11:53.118 [TestNG-test-UI Tests-1] DEBUG com.nopcommerce.demo.tests.SignUpTest - Fetching success message
+2025-11-12 01:11:53.118 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.pages.SignUpPage - Fetching Success message after registering
+2025-11-12 01:11:53.136 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.tests.SignUpTest - Test passed : Account created successfully
+2025-11-12 01:11:53.233 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.DriverFactory - WebDriver session ended
+2025-11-12 01:11:53.233 [TestNG-test-UI Tests-1] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver closed successfully
+2025-11-12 01:11:58.286 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.RetryAnalyzer - 🔁 Retrying test 'filterByPriceTest' (attempt 2)
+2025-11-12 01:11:58.406 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.DriverFactory - WebDriver session ended
+2025-11-12 01:11:58.406 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver closed successfully
+2025-11-12 01:11:58.406 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.utils.ConfigReader - Configuration loaded successfully from src/main/resources/config.properties
+2025-11-12 01:11:58.406 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.BaseTest - Initializing WebDriver
+2025-11-12 01:11:58.406 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: browser = chrome
+2025-11-12 01:11:58.406 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.DriverFactory - Initializing WebDriver for browser: chrome
+2025-11-12 01:11:58.861 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.base.DriverFactory - ChromeDriver initialized successfully
+2025-11-12 01:11:59.232 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.DriverFactory - Browser window maximized
+2025-11-12 01:11:59.232 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver initialized successfully
+2025-11-12 01:11:59.233 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.utils.ConfigReader - Reading property: url = https://demo.nopcommerce.com/
+2025-11-12 01:11:59.987 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.reporting.ExtentTestManager - Test started: filterByPriceTest
+2025-11-12 01:11:59.991 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.tests.PLPTest - Start PLP filter by price test
+2025-11-12 01:11:59.991 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.tests.PLPTest - Send book to product search bar
+2025-11-12 01:12:00.146 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.pages.HomePage - Entered 'book' in search field
+2025-11-12 01:12:00.146 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.tests.PLPTest - Clicking search button
+2025-11-12 01:12:00.856 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.pages.HomePage - Search button clicked
+2025-11-12 01:12:00.856 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.tests.PLPTest - Navigated to PLP
+2025-11-12 01:12:00.857 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.tests.PLPTest - Selecting 1000.0 and 1500.0 from the slider

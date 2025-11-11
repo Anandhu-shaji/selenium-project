@@ -28,7 +28,7 @@ public class EmailUtil {
                 return new PasswordAuthentication(senderEmail, password);
             }
         });
-        session.setDebug(true);
+        //session.setDebug(true);
 
         try {
             Message msg = new MimeMessage(session);
