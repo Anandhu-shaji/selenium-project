@@ -5,7 +5,7 @@ target/
 .kotlin
 # Ignore all reports
 reports/
-
+logs/
 ### IntelliJ IDEA ###
 .idea/modules.xml
 .idea/jarRepositories.xml

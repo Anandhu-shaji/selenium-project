@@ -374,3 +374,38 @@ São Paulo – SP, 01414-000
 2025-11-12 01:12:00.856 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.pages.HomePage - Search button clicked
 2025-11-12 01:12:00.856 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.tests.PLPTest - Navigated to PLP
 2025-11-12 01:12:00.857 [TestNG-test-UI Tests-2] DEBUG com.nopcommerce.demo.tests.PLPTest - Selecting 1000.0 and 1500.0 from the slider
+2025-11-12 01:13:40.158 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.tests.PLPTest - Products filtered correctly: true
+2025-11-12 01:13:40.158 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.tests.PLPTest - Filter by price range validation passed
+2025-11-12 01:13:40.280 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.DriverFactory - WebDriver session ended
+2025-11-12 01:13:40.280 [TestNG-test-UI Tests-2] INFO  com.nopcommerce.demo.base.BaseTest - WebDriver closed successfully
+2025-11-12 01:13:40.362 [main] INFO  com.nopcommerce.demo.reporting.ExtentManager - ExtentReports flushed successfully
+2025-11-12 01:13:40.363 [TestNG-test-API Tests-1] INFO  com.nopcommerce.demo.reporting.ExtentTestManager - Test started: testCreateUser
+2025-11-12 01:13:40.363 [TestNG-test-API Tests-1] INFO  com.nopcommerce.demo.tests.ApiTest - Starting test: Verify POST /users API creates a new user
+2025-11-12 01:13:40.363 [TestNG-test-API Tests-2] INFO  com.nopcommerce.demo.reporting.ExtentTestManager - Test started: testGetUsers
+2025-11-12 01:13:40.364 [TestNG-test-API Tests-1] DEBUG com.nopcommerce.demo.tests.ApiTest - Request body: {name=John Doe, job=QA Engineer}
+2025-11-12 01:13:40.364 [TestNG-test-API Tests-1] DEBUG com.nopcommerce.demo.tests.ApiTest - Sending POST request to endpoint: https://reqres.in/api/users/2
+2025-11-12 01:13:40.364 [TestNG-test-API Tests-2] INFO  com.nopcommerce.demo.tests.ApiTest - Starting test: Verify GET /users API returns 200 and valid data
+2025-11-12 01:13:40.364 [TestNG-test-API Tests-2] DEBUG com.nopcommerce.demo.tests.ApiTest - Sending GET request to endpoint: https://reqres.in/api/users/2
+2025-11-12 01:13:40.364 [TestNG-test-API Tests-2] INFO  com.nopcommerce.demo.api.ApiClient - Calling GET request with endpoint https://reqres.in/api/users/2
+2025-11-12 01:13:40.364 [TestNG-test-API Tests-1] INFO  com.nopcommerce.demo.api.ApiClient - Calling POST request with endpoint https://reqres.in/api/users/2
+2025-11-12 01:13:40.937 [TestNG-test-API Tests-2] INFO  com.nopcommerce.demo.tests.ApiTest - Response received with status code: 200
+2025-11-12 01:13:40.938 [TestNG-test-API Tests-2] INFO  com.nopcommerce.demo.api.ApiUtils - Validated status code 200 .Test passed
+2025-11-12 01:13:40.938 [TestNG-test-API Tests-2] INFO  com.nopcommerce.demo.tests.ApiTest - Status code validation passed..
+2025-11-12 01:13:41.084 [TestNG-test-API Tests-2] INFO  com.nopcommerce.demo.api.ApiUtils - Validated response key : 'data.email' ,value : 'janet.weaver@reqres.in' .Test passed.
+2025-11-12 01:13:41.084 [TestNG-test-API Tests-2] INFO  com.nopcommerce.demo.tests.ApiTest - Email validation successful.
+2025-11-12 01:13:41.427 [TestNG-test-API Tests-1] INFO  com.nopcommerce.demo.tests.ApiTest - Response received with status code: 401
+2025-11-12 01:13:41.430 [TestNG-test-API Tests-1] INFO  com.nopcommerce.demo.base.RetryAnalyzer - 🔁 Retrying test 'testCreateUser' (attempt 2)
+2025-11-12 01:13:41.430 [TestNG-test-API Tests-1] INFO  com.nopcommerce.demo.reporting.ExtentTestManager - Test started: testCreateUser
+2025-11-12 01:13:41.431 [TestNG-test-API Tests-1] INFO  com.nopcommerce.demo.tests.ApiTest - Starting test: Verify POST /users API creates a new user
+2025-11-12 01:13:41.431 [TestNG-test-API Tests-1] DEBUG com.nopcommerce.demo.tests.ApiTest - Request body: {name=John Doe, job=QA Engineer}
+2025-11-12 01:13:41.431 [TestNG-test-API Tests-1] DEBUG com.nopcommerce.demo.tests.ApiTest - Sending POST request to endpoint: https://reqres.in/api/users/2
+2025-11-12 01:13:41.431 [TestNG-test-API Tests-1] INFO  com.nopcommerce.demo.api.ApiClient - Calling POST request with endpoint https://reqres.in/api/users/2
+2025-11-12 01:13:41.709 [TestNG-test-API Tests-1] INFO  com.nopcommerce.demo.tests.ApiTest - Response received with status code: 401
+2025-11-12 01:13:41.709 [TestNG-test-API Tests-1] INFO  com.nopcommerce.demo.base.RetryAnalyzer - 🔁 Retrying test 'testCreateUser' (attempt 3)
+2025-11-12 01:13:41.710 [TestNG-test-API Tests-1] INFO  com.nopcommerce.demo.reporting.ExtentTestManager - Test started: testCreateUser
+2025-11-12 01:13:41.710 [TestNG-test-API Tests-1] INFO  com.nopcommerce.demo.tests.ApiTest - Starting test: Verify POST /users API creates a new user
+2025-11-12 01:13:41.710 [TestNG-test-API Tests-1] DEBUG com.nopcommerce.demo.tests.ApiTest - Request body: {name=John Doe, job=QA Engineer}
+2025-11-12 01:13:41.710 [TestNG-test-API Tests-1] DEBUG com.nopcommerce.demo.tests.ApiTest - Sending POST request to endpoint: https://reqres.in/api/users/2
+2025-11-12 01:13:41.710 [TestNG-test-API Tests-1] INFO  com.nopcommerce.demo.api.ApiClient - Calling POST request with endpoint https://reqres.in/api/users/2
+2025-11-12 01:13:41.992 [TestNG-test-API Tests-1] INFO  com.nopcommerce.demo.tests.ApiTest - Response received with status code: 401
+2025-11-12 01:13:42.012 [main] INFO  com.nopcommerce.demo.reporting.ExtentManager - ExtentReports flushed successfully
