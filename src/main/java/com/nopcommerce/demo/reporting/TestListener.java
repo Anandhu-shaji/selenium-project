@@ -1,7 +1,6 @@
 package com.nopcommerce.demo.reporting;
 
 import com.nopcommerce.demo.base.DriverFactory;
-import com.nopcommerce.demo.utils.ExcelUtils;
 import com.nopcommerce.demo.utils.ScreenshotUtil;
 import org.testng.ITestListener;
 import org.testng.ITestResult;
@@ -17,12 +16,12 @@ public class TestListener implements ITestListener {
 
     @Override
     public void onTestSuccess(ITestResult result) {
-        ExtentTestManager.getTest().log(Status.PASS, "✅ Test Passed: " + result.getName());
+        ExtentTestManager.getTest().log(Status.PASS, " Test Passed: " + result.getName());
     }
 
     @Override
     public void onTestFailure(ITestResult result) {
-        ExtentTestManager.getTest().log(Status.FAIL, "❌ Test Failed: " + result.getThrowable());
+        ExtentTestManager.getTest().log(Status.FAIL, "Test Failed: " + result.getThrowable());
         try {
             // Capture screenshot for UI test failures only
             String path = ScreenshotUtil.captureScreenshot(DriverFactory.getDriver(), result.getName());
@@ -34,7 +33,7 @@ public class TestListener implements ITestListener {
 
     @Override
     public void onTestSkipped(ITestResult result) {
-        ExtentTestManager.getTest().log(Status.SKIP, "⚠️ Test Skipped: " + result.getName());
+        ExtentTestManager.getTest().log(Status.SKIP, "Test Skipped: " + result.getName());
     }
 
     @Override

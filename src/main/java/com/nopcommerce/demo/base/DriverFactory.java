@@ -10,7 +10,8 @@ import io.github.bonigarcia.wdm.WebDriverManager;
 public class DriverFactory {
     private static ThreadLocal<WebDriver> driver = new ThreadLocal<>();
     private static final Logger logger = LogManager.getLogger(DriverFactory.class);
-    public static WebDriver  initDriver(String browser) {
+
+    public static WebDriver initDriver(String browser) {
         logger.info("Initializing WebDriver for browser: {}", browser);
         try {
             if (browser.equalsIgnoreCase("chrome")) {
@@ -28,16 +29,16 @@ public class DriverFactory {
 
             driver.get().manage().window().maximize();
             logger.info("Browser window maximized");
-        }catch (Exception e){
+        } catch (Exception e) {
             logger.error("Error initializing WebDriver", e);
         }
         return driver.get();
     }
+
     public static WebDriver getDriver() {
 
         return driver.get();
     }
-
 
 
     public static void quitDriver() {
@@ -45,7 +46,7 @@ public class DriverFactory {
             driver.get().quit();
             logger.info("WebDriver session ended");
             driver.remove();
-        }else{
+        } else {
             logger.warn("WebDriver is not initialized. Nothing to quit.");
         }
     }

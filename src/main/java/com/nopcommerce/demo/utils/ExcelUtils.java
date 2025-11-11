@@ -1,4 +1,7 @@
 package com.nopcommerce.demo.utils;
+
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 import org.apache.poi.ss.usermodel.Cell;
 import org.apache.poi.ss.usermodel.DataFormatter;
 import org.apache.poi.ss.usermodel.Sheet;
@@ -10,10 +13,11 @@ import java.io.FileInputStream;
 import java.io.IOException;
 
 public class ExcelUtils {
-
+    private static final Logger logger = LogManager.getLogger(ExcelUtils.class);
     private static Workbook workbook;
     private static Sheet sheet;
-    public static Object[][] readExcels(String filePath , String sheetName) {
+
+    public static Object[][] readExcels(String filePath, String sheetName) {
 
         try (FileInputStream fis = new FileInputStream(filePath);
              Workbook workbook = new XSSFWorkbook(fis)) {
@@ -28,8 +32,10 @@ public class ExcelUtils {
                     data[i - 1][j] = sheet.getRow(i).getCell(j).toString();
                 }
             }
+            logger.debug("Read cell data [row {}, col {}]", rows, cols);
             return data;
         } catch (IOException e) {
+            logger.error("Failed to read cell ");
             throw new RuntimeException(e);
         }
     }
@@ -41,8 +47,10 @@ public class ExcelUtils {
     }
 
     public static int getRowCount() {
+        logger.debug("Total rows in sheet: {}", sheet.getLastRowNum() + 1);
         return sheet.getPhysicalNumberOfRows();
     }
+
     public void close() {
         try {
             workbook.close();

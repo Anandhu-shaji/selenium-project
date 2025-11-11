@@ -9,29 +9,33 @@ import org.testng.Assert;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
+
 @Listeners(TestListener.class)
 public class HomePageTests extends BaseTest {
     private static final Logger logger = LogManager.getLogger(HomePageTests.class);
     private HomePage homePage;
+
     @BeforeMethod
-    public void setup(){
+    public void setup() {
         homePage = new HomePage(driver);
 
     }
+
     @Test
-    public void testHomePageTitle(){
+    public void testHomePageTitle() {
         logger.info("Starting Home page title test");
-        String actualTitle=homePage.getTitle();
-        logger.debug("Got home page title : "+actualTitle);
-        Assert.assertEquals(actualTitle,"nopCommerce demo store");
+        String actualTitle = homePage.getTitle();
+        logger.debug("Got home page title : " + actualTitle);
+        Assert.assertEquals(actualTitle, "nopCommerce demo store");
         logger.info("Test passed");
     }
+
     @Test
-    public void checkNewsletterFieldVisible(){
+    public void checkNewsletterFieldVisible() {
         logger.info("Starting News letter field validation");
-        Boolean newsLetterField=homePage.isNewsLetterFieldDisplayed();
+        Boolean newsLetterField = homePage.isNewsLetterFieldDisplayed();
         logger.debug("Got the news letter field");
-        Assert.assertTrue(newsLetterField,"News letter field is not displayed");
+        Assert.assertTrue(newsLetterField, "News letter field is not displayed");
         logger.info("Test passed");
 
     }
