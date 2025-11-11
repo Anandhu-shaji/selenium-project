@@ -4,7 +4,7 @@
     <!-- Properties -->
     <Properties>
         <!-- Directory where logs will be stored -->
-        <Property name="LOG_DIR">logs</Property>
+        <Property name="LOG_DIR">reports/logs</Property>
         <!-- Log file name -->
         <Property name="LOG_FILE_NAME">application.log</Property>
         <!-- Pattern for log messages -->
